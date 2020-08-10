@@ -2,7 +2,7 @@
 
 ## DWM1001 Positioning Modules
 
-10Hz maximum rate. Accuracy < 10 cm (+-5cm). Tested with one tag, one initiator, and 2 anchors. Anchors and initiator arranged along an isosceles right triangle with  identical leg lengths of 2 meters.  [Full datasheet](https://www.decawave.com/sites/default/files/dwm1001_datasheet.pdf) [Performance Overview](https://www.decawave.com/sites/default/files/dwm1001_system_overview.pdf)
+10Hz maximum rate. Accuracy < 10 cm (+-5cm). Tested with one tag, one initiator, and 2 anchors. Anchors and initiator arranged along an isosceles right triangle with  identical leg lengths of 2 meters.  [Full datasheet](https://www.decawave.com/sites/default/files/dwm1001_datasheet.pdf) , [Performance Overview](https://www.decawave.com/sites/default/files/dwm1001_system_overview.pdf)
 
 
 ## BNO055 IMU
