@@ -2,12 +2,14 @@
 
 ## What is Skid Steer?
 
+
 Skid steer, or differential drive, is a drivetrain configuration whereby the motors on each side are locked in synchronization. There is thus only separate control over the left and right sides. Wheels are typically held in a rigid configuration relative to the body of the vehicle.  Forward / backwards movement is achieved by rotating the left and right side wheels in the same direction. Turning can be achieved by opposite rotations on each side.
 
 This drivetrain implementation is common on forklifts, or skid-steer loaders used in excavation / construction.
-
+![skidsteer](https://thumbs.gfycat.com/HardPleasantGarpike-size_restricted.gif)
 
 For more information, see this [Wikipedia Article](https://en.wikipedia.org/wiki/Skid-steer_loader#Applications)
+
 
 ## How sciencebot Uses Skid Steer
 
