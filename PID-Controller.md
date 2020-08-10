@@ -15,7 +15,10 @@ PID control is useful for vehicle movement and orientation.
 Firstly, an angular controller (whose input is the difference between the vehicle's current heading and its desired heading) can be used to instruct the vehicle to rotate to a desired heading in an efficient manner.
 
 A linear controller can be used to inform the vehicle how fast to move based on an error of distance to the target location.
-![position_pid](https://github.com/lucastliu/sciencebot/blob/master/images/position_pid.png)
+
+Error formulas for the angular and linear controllers. Be careful when applying trigonometry to find the angle differential. Mind the quadrants!
+![position_pid](https://github.com/lucastliu/sciencebot/blob/master/images/pos_pid.png)
+
 
 When these two controllers are combined, a waypoint seeking control system can be developed to move your vehicle to a desired location. A well tuned system will not only efficiently navigate to the waypoint, but is also robust to differences between theoretical motion and real movement. On each loop, the PID controller gets a chance to adjust its response based on new error feedback.
 
