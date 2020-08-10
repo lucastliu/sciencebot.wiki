@@ -16,6 +16,8 @@ Firstly, an angular controller (whose input is the difference between the vehicl
 
 A linear controller can be used to inform the vehicle how fast to move based on an error of distance to the target location.
 
+Such a setup would be considered a position PID system.
+
 Error formulas for the angular and linear controllers. Be careful when applying trigonometry to find the angle differential. Mind the quadrants!
 ![position_pid](https://github.com/lucastliu/sciencebot/blob/master/images/pos_pid.png)
 
