@@ -1,5 +1,3 @@
-# Background
-
 This project was born out of lessons learned from an earlier research initiative, whereby an autonomous vehicle prototype needed to be quickly formed. 
 
 The project was under-specified for quite some time, warranting the need for a platform that could easily accommodate a frequently changing set of sensors and hardware. I had little background in robotics, which necessitated a repeated process of trial and error, experimenting with various technologies.
