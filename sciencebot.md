@@ -1,0 +1,50 @@
+
+[![GPLv3 License][license-shield]][license-url]
+
+<!-- PROJECT LOGO -->
+<br />
+<p align="center">
+  <a href="https://github.com/lucastliu/sciencebot">
+    <img src="https://github.com/lucastliu/sciencebot/blob/master/images/bot34.jpg" alt="Logo" width="426" height="328">
+  </a>
+
+  <h3 align="center">sciencebot</h3>
+
+  <p align="center">
+    A modular & economical research vehicle platform
+    <br />
+    <a href="https://github.com/lucastliu/sciencebot/blob/master/README.md">Hardware</a>
+    ·
+    <a href="https://github.com/lucastliu/sciencebot/blob/master/README.md">Software</a>
+    ·
+    <a href="https://github.com/lucastliu/sciencebot/issues">Request Feature</a>
+  </p>
+</p>
+
+
+# Wiki Homepage
+
+## Introduction
+
+Welcome to the sciencebot wiki!
+
+This open-source project is a venture into designing a research vehicle platform which is:
+
+1. Capable: Able to carry out complex goals and tasks
+2. Economical: Pushes functional limits without using overly-expensive components
+3. Extensible: Can be easily modified (software & hardware payloads) to complete new missions and incorporate additional features
+
+## Organization
+
+Documentation is organized into 3 main parts: Software, Hardware, and the Wiki.
+
+Software contains information about computing per-requisites and package installation steps.
+
+Hardware contains information about the physical build components of the vehicle.
+
+The wiki contains information about project motivations, concepts, and topics. 
+
+<!-- MARKDOWN LINKS & IMAGES -->
+<!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
+[license-shield]: https://img.shields.io/badge/License-GPLv3-blue.svg
+[license-url]: https://github.com/lucastliu/sciencebot/LICENSE.txt
