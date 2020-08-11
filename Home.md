@@ -24,5 +24,5 @@ After the reflecting on the project, the idea of sciencebot was born: To create 
 
 I've learned a lot over the course of this endeavor, and my hope is that sciencebot can help jump-start your autonomous vehicle research initiative.
 
-- Lucas 
+--- Lucas 
 
