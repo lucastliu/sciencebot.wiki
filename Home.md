@@ -1,4 +1,3 @@
-
 [![GPLv3 License][license-shield]][license-url]
 
 <!-- PROJECT LOGO -->
@@ -44,6 +43,15 @@ Software contains information about computing per-requisites and package install
 
 The wiki contains information about project motivations, concepts, and topics. 
 
+## Contact
+
+Developed & Maintained by Lucas Liu
+
+email: lucas.liu AT duke.edu
+
+## Acknowledgements
+
+Special thanks to Dr. Tyler Bletsch for his mentorship during this project
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
 [license-shield]: https://img.shields.io/badge/License-GPLv3-blue.svg
