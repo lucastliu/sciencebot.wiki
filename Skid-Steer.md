@@ -18,6 +18,7 @@ Skid steer is the chosen drivetrain for the sciencebot vehicle (thought the arch
 A formula exists for converting a desired linear and angular velocity to velocity commands for the left and right side:
 
 left_velocity = (linear - angular * WHEEL_BASE / 2.0) / RADIUS
+
 right_velocity = (linear + angular * WHEEL_BASE / 2.0) / RADIUS
 
 where WHEEL_BASE is the distance between the left and right wheels, and RADIUS is the radius of each wheel.
