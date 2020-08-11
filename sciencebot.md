@@ -36,11 +36,11 @@ This open-source project is a venture into designing a research vehicle platform
 
 ## Organization
 
-Documentation is organized into 3 main parts: Software, Hardware, and the Wiki.
-
-Software contains information about computing per-requisites and package installation steps.
+Documentation is organized into 3 main parts: Hardware, Software and the Wiki.
 
 Hardware contains information about the physical build components of the vehicle.
+
+Software contains information about computing per-requisites and package installation steps.
 
 The wiki contains information about project motivations, concepts, and topics. 
 
