@@ -4,7 +4,7 @@
 <br />
 <p align="center">
   <a href="https://github.com/lucastliu/sciencebot">
-    <img src="https://github.com/lucastliu/sciencebot/blob/master/images/bot34.jpg" alt="Logo" width="426" height="328">
+    <img src="https://github.com/lucastliu/sciencebot/blob/master/images/bot34.png" alt="Logo" width="426" height="328">
   </a>
 
   <h3 align="center">sciencebot</h3>
