@@ -16,4 +16,7 @@ Manuever without smoothing:
 
 With Weighted Moving Average:
 
-![smooth](https://github.com/lucastliu/sciencebot/blob/master/images/smooth.gif)
+<p align="center">
+  <a href="https://github.com/lucastliu/sciencebot">
+    <img src="https://github.com/lucastliu/sciencebot/blob/master/images/smooth.gif" alt="cut" width="180" height="320">
+  </a>
