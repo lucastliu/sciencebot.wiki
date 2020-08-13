@@ -10,7 +10,7 @@ Capable of turning to +- 5 degrees of a target heading. IMU heading can give hig
 
 ## Automatic Correction
 
-Thanks to sciencebot's [PID Controllers](wiki/PID-Controller), sciencebot has a continuously modulated response during goal seeking. This not only improves the efficiency and accuracy, but also means that disturbances from external forces during execution will be corrected for automatically.
+Thanks to sciencebot's [PID Controllers](https://github.com/lucastliu/sciencebot/wiki/PID-Controller), sciencebot has a continuously modulated response during goal seeking. This not only improves the efficiency and accuracy, but also means that disturbances from external forces during execution will be corrected for automatically.
 
 
 ## Vehicle Speeds
