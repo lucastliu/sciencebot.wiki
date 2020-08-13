@@ -8,6 +8,11 @@ Large barrier to improvement is the granularity of the DWM1001 positioning senso
 ## Heading Goal Seeking
 Capable of turning to +- 5 degrees of a target heading. IMU heading can give highly accurate information, but smarter software or better wheels / motors are required for higher precision. Currently, sciencebot uses skid steer drivetrain for turning, which is difficult to be precise with, especially considering real frictional forces. See [skid steer wiki page](https://github.com/lucastliu/sciencebot/wiki/Skid-Steer) for more details.
 
+## Automatic Correction
+
+Thanks to sciencebot's [PID Controllers](wiki/PID-Controller), sciencebot has a continuously modulated response during goal seeking. This not only improves the efficiency and accuracy, but also means that disturbances from external forces during execution will be corrected for automatically.
+
+
 ## Vehicle Speeds
 
 Measured to be capable of real movement speeds between .75 m/s to 1.1 m/s. Stronger motors / better wheels needed for improved functionality.
