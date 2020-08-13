@@ -11,7 +11,7 @@ sciencebot uses a moving average to create smoother motion. Sequential commands 
 Manuever without smoothing:
 <p align="center">
   <a href="https://github.com/lucastliu/sciencebot">
-    <img src="https://github.com/lucastliu/sciencebot/blob/master/images/cut.gif" alt="cut" width="90" height="320">
+    <img src="https://github.com/lucastliu/sciencebot/blob/master/images/cut.gif" alt="cut" width="180" height="320">
   </a>
 
 With Weighted Moving Average:
