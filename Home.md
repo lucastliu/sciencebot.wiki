@@ -45,13 +45,13 @@ The wiki contains information about project motivations, concepts, and topics.
 
 ## Learn More
 
-On the wiki, you can learn more about the [ROS Architecture](), [review sciencebot capabilities](), discover [the story]() behind the creation of sciencebot, or learn about topics & concepts used in the sciencebot project, such as:
+On the wiki, you can learn more about the [ROS Architecture](wiki/ROS-Architecture), [review sciencebot capabilities](wiki/System-Capabilities), discover [the story](wiki/The-Story) behind the creation of sciencebot, or learn about topics & concepts used in the sciencebot project, such as:
 
 [Skid Steer](wiki/Skid-Steer)
 
-[PID Control]()
+[PID Control](wiki/PID-Controller)
 
-[Moving Average]()
+[Moving Average](wiki/Moving-Average)
 
 
 ## Contact
