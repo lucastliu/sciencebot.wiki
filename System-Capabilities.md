@@ -6,7 +6,9 @@ Capable of consistently reaching within a 20 cm radius of a target XY location. 
 Large barrier to improvement is the granularity of the DWM1001 positioning sensor network. To a lesser degree, delay between motor command send and real motor response is also a barrier.
 
 ## Heading Goal Seeking
-Capable of turning to +- 5 degrees of a target heading. sciencebot uses a skid steer drivetrain for turning, which enables the sciencebot to turn in place for extreme maneuverability in tight spaces. However, the skid steer can be difficult to be precise with, especially considering real frictional forces. See [skid steer wiki page](https://github.com/lucastliu/sciencebot/wiki/Skid-Steer) for more details. IMU heading can give highly accurate information, but smarter software or better wheels / motors are required for higher precision. 
+Capable of turning to +- 5 degrees of a target heading. sciencebot uses a skid steer drivetrain for turning, which enables the sciencebot to turn in place for extreme maneuverability in tight spaces. However, the skid steer can be difficult to be precise with, especially considering real frictional forces. See [skid steer wiki page](https://github.com/lucastliu/sciencebot/wiki/Skid-Steer) for more details. IMU heading can give highly accurate information, but smarter software or better wheels / motors are required for higher precision.
+
+![turn](https://github.com/lucastliu/sciencebot/blob/master/images/turn.gif)
 
 ## Automatic Correction
 
