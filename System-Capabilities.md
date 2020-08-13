@@ -1,18 +1,7 @@
-# Sensor Capabilities
-
-## DWM1001 Positioning Modules
-
-10Hz maximum rate. Accuracy < 10 cm (+-5cm). Tested with one tag, one initiator, and 2 anchors. Anchors and initiator arranged along an isosceles right triangle with  identical leg lengths of 2 meters. Optionally can have more tags and / or anchors in the system.  [Full datasheet](https://www.decawave.com/sites/default/files/dwm1001_datasheet.pdf) , [Performance Overview](https://www.decawave.com/sites/default/files/dwm1001_system_overview.pdf)
-
-
-## BNO055 IMU
-
-Many functionalities, including heading, can be sampled at 100Hz. angle measurements accurate to .1 degrees, possibly more accurate. [More info](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-bno055-absolute-orientation-sensor.pdf)
-
 # sciencebot Capabilities
 
 ## XY Goal Seeking
-Capable of consistently reaching within a 20 cm radius of a target XY location. Can be further tuned to a 15 cm radius for specific distances, but other target distances will suffer. Example: Can use a specific setup to move back and forth between targets that are 50cm away from each other more accurately, but an ask to move to a target that is only 25 cm away will require a different set of parameters. This is due to an imperfect translation from desired velocity- to desired wheel spin rate - to real vehicle movement.
+Capable of consistently reaching within a 20 cm radius of a target XY location. Able to chain multiple waypoints in succession. Can be further tuned to a 15 cm radius for specific distances, but other target distances will suffer. Example: Can use a specific setup to move back and forth between targets that are 50cm away from each other more accurately, but an ask to move to a target that is only 25 cm away will require a different set of parameters. This is due to an imperfect translation from desired velocity- to desired wheel spin rate - to real vehicle movement.
 
 Large barrier to improvement is the granularity of the DWM1001 positioning sensor network. To a lesser degree, delay between motor command send and real motor response is also a barrier.
 
@@ -23,9 +12,19 @@ Capable of turning to +- 5 degrees of a target heading. IMU heading can give hig
 
 Measured to be capable of real movement speeds between .75 m/s to 1.1 m/s. Stronger motors / better wheels needed for improved functionality.
 
-## Battery Life
+# Sensor Capabilities
 
-### 18650
+## DWM1001 Positioning Modules
+
+10Hz maximum rate. Accuracy < 10 cm (+-5cm). Tested with one tag, one initiator, and 2 anchors. Anchors and initiator arranged along an isosceles right triangle with  identical leg lengths of 2 meters. Optionally can have more tags and / or anchors in the system.  [Full datasheet](https://www.decawave.com/sites/default/files/dwm1001_datasheet.pdf) , [Performance Overview](https://www.decawave.com/sites/default/files/dwm1001_system_overview.pdf)
+
+## BNO055 IMU
+
+Many functionalities, including heading, can be sampled at 100Hz. angle measurements accurate to .1 degrees, possibly more accurate. [More info](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-bno055-absolute-orientation-sensor.pdf)
+
+# Power
+
+### 18650 Batteries
 
 3x commodity level 18650 batteries were capable of running the RPi and Arduino for less than 30 minutes. As the battery profile degrades over this 30 minutes, the motor performance begins to suffer. If just powering the motors, about an hour of moderate usage is possible.
 
