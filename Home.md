@@ -43,6 +43,17 @@ Software contains information about computing per-requisites and package install
 
 The wiki contains information about project motivations, concepts, and topics. 
 
+## Learn More
+
+On the wiki, you can learn more about the [ROS Architecture](), [review sciencebot capabilities](), discover [the story]() behind the creation of sciencebot, or learn about topics & concepts used in the sciencebot project, such as:
+
+[Skid Steer](wiki/Skid-Steer)
+
+[PID Control]()
+
+[Moving Average]()
+
+
 ## Contact
 
 Developed & Maintained by Lucas Liu
