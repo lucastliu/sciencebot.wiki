@@ -1,9 +1,11 @@
 # sciencebot Capabilities
 
 ## XY Goal Seeking
-Capable of consistently reaching within a 20 cm radius of a target XY location. Able to chain multiple waypoints in succession. Can be further tuned to a 15 cm radius for specific distances, but other target distances will suffer. Example: Can use a specific setup to move back and forth between targets that are 50cm away from each other more accurately, but an ask to move to a target that is only 25 cm away will require a different set of parameters. This is due to an imperfect translation from desired velocity- to desired wheel spin rate - to real vehicle movement.
+Capable of consistently reaching within a 20 cm radius of a target XY location. Able to chain multiple waypoints in succession. Can be further tuned to a 15 cm radius for specific distances, but other target distances will suffer. Example: Can use a specific setup to move back and forth between targets that are 50cm away from each other more accurately, but an ask to move to a target that is only 25 cm away will require a different set of parameters. This is due to an imperfect translation from desired velocity - to desired wheel spin rate - to real vehicle movement.
 
 Large barrier to improvement is the granularity of the DWM1001 positioning sensor network. To a lesser degree, delay between motor command send and real motor response is also a barrier.
+
+![multi](https://github.com/lucastliu/sciencebot/blob/master/images/multi.gif)
 
 ## Heading Goal Seeking
 Capable of turning to +- 5 degrees of a target heading. sciencebot uses a skid steer drivetrain for turning, which enables the sciencebot to turn in place for extreme maneuverability in tight spaces. However, the skid steer can be difficult to be precise with, especially considering real frictional forces. See [skid steer wiki page](https://github.com/lucastliu/sciencebot/wiki/Skid-Steer) for more details. IMU heading can give highly accurate information, but smarter software or better wheels / motors are required for higher precision.
