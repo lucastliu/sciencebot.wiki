@@ -53,6 +53,27 @@ On the wiki, you can learn more about the [ROS Architecture](wiki/ROS-Architectu
 
 [Moving Average](wiki/Moving-Average)
 
+<!-- LICENSE -->
+## License
+
+    Copyright © 2020 Lucas Liu
+
+    sciencebot
+
+    sciencebot is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    sciencebot is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with sciencebot.  If not, see <https://www.gnu.org/licenses/>.
+
+This repository includes modified versions of other source code from the ROS open source community. The relevant subfolders each have their own license. All other files fall under the GPLv3 license as described above.
 
 ## Contact
 
