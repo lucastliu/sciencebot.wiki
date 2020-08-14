@@ -12,7 +12,7 @@
   <p align="center">
     A modular & economical research vehicle platform
     <br />
-    <a href="https://github.com/lucastliu/sciencebot/blob/master/README.md">Hardware</a>
+    <a href="https://github.com/lucastliu/sciencebot/blob/master/HARDWARE.md">Hardware</a>
     ·
     <a href="https://github.com/lucastliu/sciencebot/blob/master/README.md">Software</a>
     ·
