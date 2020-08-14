@@ -34,7 +34,7 @@ Firstly, a desired next move, in this case a linear and angular velocity (from a
 
 Additionally, the interplay between the angular and linear controller is non-trivial. Even if both controllers were individually well tuned, they are not guaranteed to work well together. As the two controllers essentially "compete for attention" over influencing the next motor command, a desirable balance must be struck between them.
 
-The sciencebot implementation uses a modified combination of an angular and linear controller. When the vehicle is pointed too far in the angular direction, the software choose to prioritize turning only. Once within a certain threshold, a combination of forward linear movement and angular (turning) is employed. 
+[The sciencebot implementation](https://github.com/lucastliu/sciencebot/wiki/System-Capabilities#xy-goal-seeking) uses a modified combination of an angular and linear controller. When the vehicle is pointed too far in the angular direction, the software choose to prioritize turning only. Once within a certain threshold, a combination of forward linear movement and angular (turning) is employed. 
 
 Within each regime of operation, special limits are imposed on the controllers. When the vehicle is pointing in a relatively correct heading, the angular controller is prevented from modifying the linear controller's input by too much. This prevents the vehicle from "swerving" back and forth, as it endlessly attempts to achieve an exact heading, sacrificing effective forward progress. 
 
