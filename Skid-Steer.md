@@ -13,7 +13,7 @@ For more information, see this [Wikipedia Article](https://en.wikipedia.org/wiki
 
 ## How sciencebot Uses Skid Steer
 
-Skid steer is the chosen drivetrain for the sciencebot vehicle (thought the architecture is easily modified to support other drivetrains / motor configurations).
+Skid steer is the chosen drivetrain for the sciencebot vehicle (thought the architecture is easily modified to support other drivetrains / motor configurations). See it in action [here](https://github.com/lucastliu/sciencebot/wiki/System-Capabilities#heading-goal-seeking)
 
 A formula exists for converting a desired linear and angular velocity to velocity commands for the left and right side:
 
