@@ -17,6 +17,8 @@
     <a href="https://github.com/lucastliu/sciencebot/blob/master/README.md">Software</a>
     ·
     <a href="https://github.com/lucastliu/sciencebot/issues">Request Feature</a>
+    <br />
+    <a href="https://github.com/lucastliu/sciencebot/wiki/System-Capabilities"><b>See sciencebot in action » </b></a>
   </p>
 </p>
 
